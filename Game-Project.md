@@ -1,1 +1,1 @@
-Game Project
+[Game Project email Oct. 21](https://github.com/VacRom/operation-anti-matter/wiki/Game-Project-Email/)
