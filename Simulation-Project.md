@@ -49,11 +49,19 @@ use [this site](http://www.pygame.org/hifi.html) to learn more about what other 
 I'm not entirely sure how the python program draws the circle yet but should the initial state include radius? Since acceleration is proportional to radius can we just include a equation for it and have the initial state be (x, x', y, y', radius, exist)?
 Then maybe we can have
 If exist==true:
+
    Acceleration for x
+
    Acceleration for y
+
    If interact:
+
       if r1 > r2:
+
    else:
+
       exist == false
+
 else:
+
    erase circle
