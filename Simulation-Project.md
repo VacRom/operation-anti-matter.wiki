@@ -22,9 +22,13 @@ Exist will tell if a ball exists (if not true, then do not show the ball on the 
 If two balls intersect one another then the larger ball will retain its momentum and ignore the other ball's. Note that because of floating points, a ball at position 10 may not intersect a ball at position 10. So we take the values as int(10) == int(10) (more about this later).
 
 Relevant Equations:
+
 Total F = 0
+
 F = ma
+
 F(from 'spherical drag') = -6*(pi)*(dynamic viscosity)*(radius of ball)*(velocity),
+
 rewritten as: F(v) = -6pi*rho*R*v
 
 Other kinematic equations.
