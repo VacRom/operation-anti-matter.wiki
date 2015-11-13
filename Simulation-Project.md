@@ -17,7 +17,7 @@ We can build the engine of Agario as a simulation and then use that engine to bu
 
 ***
 
-Step One: Think about what parameters affect each ball
+*Step One: Think about what parameters affect each ball*
 
 state = (x, x', x'', y, y', y'', exist)
 x = x-Position,
@@ -39,5 +39,7 @@ F(from 'spherical drag') = -6*(pi)*(dynamic viscosity)*(radius of ball)*(velocit
 rewritten as: F(v) = -6pi*rho*R*v
 
 Other kinematic equations.
+
+use [this site](http://www.pygame.org/hifi.html) to learn more about what other people have done.
 
 ***
