@@ -17,7 +17,7 @@ We can build the engine of Agario as a simulation and then use that engine to bu
 
 ***
 
-*Step One: Think about what parameters affect each ball*
+**Step One: Think about what parameters affect each ball**
 
 state = (x, x', x'', y, y', y'', exist)
 x = x-Position,
