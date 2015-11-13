@@ -7,4 +7,4 @@ Ideas for simulations:
 3. Langton's Ant, an ant that makes "seemingly" random on the ground.
 4. Change of physical state for water molecules (if we want input we can change temperature using up down key?)
 5. Agario - starts out as medium sized circle, increase in size by eating smaller circles while avoiding the bigger ones (this is more of a game than simulation but I thought it looked interesting), (also in the game I think the bigger circles can fire off a part of itself to eat the smaller ones but that's a little more complicated)
-
+6. Existing games that we could try: Flood-it, flappy bird, Nibbles
