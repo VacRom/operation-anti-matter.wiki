@@ -10,3 +10,21 @@ Ideas for simulations:
 6. Existing games that we could try: Flood-it, flappy bird, Nibbles
 
 We can build the engine of Agario as a simulation and then use that engine to build a game!
+
+Step One: Think about what parameters affect each ball.
+state = (x, x', x'', y, y', y'', exist)
+x = x-Position,
+x' = x-Velocity
+x'' = x-Acceleration
+Same for y's.
+Exist will tell if a ball exists (if not true, then do not show the ball on the screen and it cannot interact with other balls).
+
+If two balls intersect one another then the larger ball will retain its momentum and ignore the other ball's. Note that because of floating points, a ball at position 10 may not intersect a ball at position 10. So we take the values as int(10) == int(10) (more about this later).
+
+Relevant Equations:
+Total F = 0
+F = ma
+F(from 'spherical drag') = -6*(pi)*(dynamic viscosity)*(radius of ball)*(velocity),
+rewritten as: F(v) = -6pi*rho*R*v
+
+Other kinematic equations.
