@@ -1,3 +1,5 @@
+**NEW DUE DATE: Nov. 20, Friday**
+
 [Original e-mail from Professor Sullivan, Nov 9.](https://github.com/VacRom/operation-anti-matter/wiki/Simulation-Project-email/)
 
 Ideas for simulations:
