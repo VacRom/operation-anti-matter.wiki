@@ -66,3 +66,9 @@ If exist==true:
 else:
 
    erase circle
+
+***
+
+Well, the F drag is proportional to the radius, but the total force should be dependent on other stuff. I guess we can exclude accelerations but it will be really useful in debugging and just checking the state of a particle at a given time easily (return state). Maybe we can do:
+
+(x, x', x'', y, y', y'', size) where if size = 0 means exists = False and size > 0 means exists = True. I'll take a closer look at the game program to see how we can draw it.
