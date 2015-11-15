@@ -76,3 +76,7 @@ Well, the F drag is proportional to the radius, but the total force should be de
 ***
 
 I made a program that draws a circle in pygame. WASD controls and QE to shrink or grow the circle.
+
+
+****
+I also made a program (it draws multiple circles and moves) but it looks really different from the things we did in class because I used an online tutorial. There's no user input yet.
