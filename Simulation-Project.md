@@ -93,3 +93,7 @@ Functionalities to add:
 3. AI. Generate multiple AI such that they have different playstyles.
 
 4. What does this simulate? Is there a real-world thing this simulates? We can easily transform this program into a Brownian Motion simulator (instead of 'eating' make the balls 'bounce').
+
+Bugs:
+
+1. The ball may get 'stuck' sometimes when it eats something and grows while off screen.
