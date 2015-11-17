@@ -80,3 +80,16 @@ I made a program that draws a circle in pygame. WASD controls and QE to shrink o
 
 ****
 I also made a program (it draws multiple circles and moves) but it looks really different from the things we did in class because I used an online tutorial. There's no user input yet.
+
+***
+
+Added a new program that shows 100 circles moving in random directions, 'eating' smaller circles. 
+Functionalities to add: 
+
+1. Different colors. This will not be too hard.
+
+2. A pseudo-periodic "splitting" mechanic.
+
+3. AI. Generate multiple AI such that they have different playstyles.
+
+4. What does this simulate? Is there a real-world thing this simulates? We can easily transform this program into a Brownian Motion simulator (instead of 'eating' make the balls 'bounce').
