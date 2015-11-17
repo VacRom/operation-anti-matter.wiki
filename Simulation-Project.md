@@ -86,7 +86,7 @@ I also made a program (it draws multiple circles and moves) but it looks really 
 Added a new program that shows 100 circles moving in random directions, 'eating' smaller circles. 
 Functionalities to add: 
 
-1. Different colors. This will not be too hard.
+1. Different colors. This will not be too hard. **DONE**
 
 2. A pseudo-periodic "splitting" mechanic.
 
@@ -97,3 +97,5 @@ Functionalities to add:
 Bugs:
 
 1. The ball may get 'stuck' sometimes when it eats something and grows while off screen.
+
+** Most important bug to fix right now: when there are many circles, the program runs very slowly. We need a way to remove an element of the list when the radius (state[n][4]) is zero. Also, we need to adjust the total number of circles over time and show that eventually we end up with only 1 circle **
