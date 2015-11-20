@@ -2,3 +2,8 @@
 
 Wonderful site for learning!
 [pygame.com](http://www.pygame.org/hifi.html)
+
+Step 0: Ideas
+
+The Stanley Parable
+The Beginner's Guide
