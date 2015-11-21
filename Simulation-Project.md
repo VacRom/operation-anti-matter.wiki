@@ -109,3 +109,10 @@ Presentations went fine! Some ideas we discussed:
 1. Piechart/graphs. Not needed. The project is fine as is.
 
 2. ??
+
+***
+So we were talking about game ideas?
+Other than the mario and room one some other ideas are:
+1. dodger (have things falling down and we use keyboard control avoid them)
+2. bouncy ball (kind of like the opposite of dodge. Have a plate on the bottom of the screen and using it to prevent the ball from touching the floor)
+3. Angry bird (we might have to figure out a way to measure the launch angle but it shouldn't be too bad?)
